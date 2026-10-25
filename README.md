@@ -1,4 +1,4 @@
-# devOps-Kubernetes-project
+# devOps-Kubernetes-on-EKS
 
 Declarative config (`deployment.yml`) to provision an Amazon EKS cluster with
 **2 worker nodes** using [`eksctl`](https://eksctl.io/).
