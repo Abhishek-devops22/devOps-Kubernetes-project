@@ -1,7 +1,7 @@
 # devOps-Kubernetes-on-EKS
 
 Declarative config (`deployment.yml`) to provision an Amazon EKS cluster with
-**2 worker nodes** using [`eksctl`](https://eksctl.io/).
+**2 worker nodes** using: [`eksctl`](https://eksctl.io/).
 
 > **Nothing in this repo creates AWS resources by itself.** The commands
 > below are the steps *you* run, on demand, when you're ready to actually
